@@ -19,7 +19,6 @@ __asm void HardFault_Handler(void)
     MRSNE R0, PSP
     B HardFault_Handler_C
 }
-
 void HardFault_Handler_C(uint32_t *stack_frame)
 {
     /*
